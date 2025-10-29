@@ -1,0 +1,180 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+     background-image: url('img/p4.jpg');
+     background-position: center;  
+     background-repeat: no-repeat;
+     background-size: cover;     
+     height: 100vh;
+               
+}
+ 
+ 
+.AppCard{
+    width: 100%;
+    max-width: 500px;
+    margin: 100px auto 0;
+    opacity: 0.5px;
+    backdrop-filter: blur(2px);
+    border-radius: 15px;
+    color: rgb(7, 7, 7);
+    padding: 40px 40px;
+    text-align: center;
+    border: 2px solid rgb(10, 10, 10);
+    margin-top: 13px;
+}
+
+.searchArea{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.searchArea input{
+    border: 0;
+    outline: 0;
+    background: #0e0d0d;
+    color: #f3efef;
+    padding: 15px 25px;
+    height: 60px;
+    border-radius: 30px;
+    flex: 1;
+    margin-right: 16px;
+    font-size: large;
+}
+.Weather-Icon{
+
+    width: 170px;
+    margin-top: 30px;
+}
+.searchArea button{
+    border: 0;
+    outline: 0;
+    background: #050505;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+}
+.searchArea button img{
+    width: 20px;
+    padding-top: 5px;
+}
+
+.WeatherDisplay h1{
+    font-size: 80px;
+    font-weight: 500;
+}
+.WeatherDisplay h2{
+    font-size: 45px;
+    font-weight: 400;
+    margin-top: -10px;
+}
+
+
+.detailsInfo{
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin-top: 50px;
+
+}
+
+.column{
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+.column img{
+    width: 50px;
+    margin-right: 10px;
+}
+
+.humidity, .wind{
+    font-size: larger;
+    margin-top: -5px;
+}
+
+
+.WeatherDisplay{
+    display: none;
+}
+
+.title{
+    margin-top: -30px;
+    margin-bottom: 15px;
+    
+}
+
+.title p{
+    font-size: 18px;
+    
+}
+
+.title p span{
+    color:#35282d;
+    font-weight: 800;
+}
+
+/* responsive */
+@media (max-width: 480px) {
+  body {
+    padding: 15px;
+  }
+
+  .AppCard {
+    padding: 15px;
+    border-radius: 15px;
+    width: 100%;
+    height: 30%;
+  }
+
+  .title h1 {
+    font-size: 1.2rem;
+    margin-top: 9%;
+  }
+
+  .title p {
+    font-size: 0.9rem;
+  }
+
+  .temperature {
+    font-size: 2rem;
+  }
+
+  .city {
+    font-size: 1.2rem;
+  }
+
+  .column img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .column p:first-child {
+    font-size: 1rem;
+  }
+
+  .searchArea {
+    margin-top: 15%;
+    gap: 8px;
+    display: flex;
+  }
+
+  .searchArea input {
+    width: 100%;
+  }
+}
+
+
+
